@@ -1,0 +1,13 @@
+{
+  "name": "poly-kalshi-quant",
+  "version": "1.0.0",
+  "description": "Empirical Prediction Market Arbitrage & Calibration Backtesting Engine for Polymarket & Kalshi",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "type": "module",
+  "keywords": ["prediction-markets", "polymarket", "kalshi", "arbitrage", "backtesting", "quant", "oracles"],
+  "author": "@arjun",
+  "license": "MIT"
+}
